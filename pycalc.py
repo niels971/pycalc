@@ -27,4 +27,5 @@ assert calc(2,"x",4) == 8
 assert calc(4,"/",2) == 2
 assert calc(4,"/",0) == None
 assert calc("chien","+","chat") == None
+assert calc(2.5,"*",3) == 7.5
 print("Test OK")
